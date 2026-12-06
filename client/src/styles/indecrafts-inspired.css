@@ -1,0 +1,60 @@
+/* Indecraft-inspired storefront polish: layout and presentation only.
+   Existing ELQARA products, images, homepage settings, and commerce flows remain data-driven. */
+:root {
+  --bg-primary: #fbfaf7;
+  --bg-secondary: #f4f1eb;
+  --bg-card: #fff;
+  --text-main: #25231f;
+  --text-body: #514d46;
+  --text-muted: #827b70;
+  --accent-gold: #a77d50;
+  --border-hairline: rgba(37, 35, 31, .09);
+  --border-medium: rgba(37, 35, 31, .18);
+  --max-w: 1440px;
+}
+.site-header { background:#fff; border-bottom-color:rgba(37,35,31,.08); }
+.site-header.scrolled { background:rgba(255,255,255,.96); }
+.announcement-bar { background:#282621; font-size:.7rem; letter-spacing:.045em; }
+.nav-inner { height:76px; }
+.nav-links { gap:clamp(1rem,2vw,2rem); }
+.nav-link { text-transform:uppercase; font-size:.75rem; letter-spacing:.075em; }
+.section-spacing { padding-top:clamp(3.25rem,6vw,5.25rem); padding-bottom:clamp(3.25rem,6vw,5.25rem); }
+.section-header-wrap { text-align:center; max-width:760px; margin:0 auto 2.5rem; }
+.section-header-wrap .pre-heading { justify-content:center; }
+.section-title { font-size:clamp(2rem,3.4vw,3.25rem); letter-spacing:-.025em; }
+.section-desc { color:var(--text-muted); max-width:620px; margin:.8rem auto 0; line-height:1.75; }
+.product-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(.8rem,1.8vw,1.6rem); }
+.product-card { background:transparent; border:0; overflow:visible; }
+.product-card:hover { transform:translateY(-2px); box-shadow:none; border-color:transparent; }
+.product-img-wrapper { aspect-ratio:4/5; background:#f0ede7; }
+.product-card:hover .product-img { transform:scale(1.035); }
+.product-info { padding:.85rem .1rem .25rem; }
+.product-cat-label { font-size:.66rem; letter-spacing:.11em; text-transform:uppercase; color:#827b70; }
+.product-name-link { font-family:var(--font-sans); font-size:.9rem; font-weight:500; line-height:1.45; }
+.product-price-row { margin-top:.35rem; gap:.55rem; }
+.product-price { font-size:.9rem; font-weight:600; }
+.product-mrp { color:#8b857b; }
+.card-hover-actions { padding:.7rem; }
+.btn-quick-add { min-height:42px; letter-spacing:.035em; }
+.wishlist-btn-card { width:36px; height:36px; }
+.category-card-hover { border-radius:0!important; }
+.category-card-hover:hover .cat-img { transform:scale(1.045); }
+.btn-primary,.btn-dark,.btn-outline { letter-spacing:.075em; }
+.hero-banner-section { min-height:clamp(360px,38vw,560px); }
+@media (min-width:1200px) {
+  .product-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (max-width:900px) {
+  .product-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:640px) {
+  .nav-inner { height:66px; }
+  .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem .65rem; }
+  .product-info { padding:.65rem .05rem .2rem; }
+  .product-name-link { font-size:.82rem; }
+  .product-price { font-size:.84rem; }
+  .section-header-wrap { margin-bottom:1.7rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .product-card,.product-img,.cat-img { transition:none!important; }
+}
